@@ -1,0 +1,12 @@
+{
+    "victim_ip": "10.150.31.142",
+    "router_ip": "10.150.31.114",
+    "interface": "eth0",
+    "sudo_password": "",
+    "dns_spoof_domains": "facebook.com,instagram.com",
+    "dns_spoof_domains_list": [
+        "facebook.com",
+        "instagram.com"
+    ],
+    "dns_redirect_ip": "10.150.31.14"
+}
